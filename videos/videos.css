@@ -27,7 +27,7 @@ section>p,h3+p{margin-top:.5rem}
 table{width:100%;border-collapse:collapse;font-size:.88rem;line-height:1.45}
 th,td{padding:.55rem .7rem;text-align:left;vertical-align:top;border-bottom:1px solid var(--line)}
 th{font-size:.72rem;letter-spacing:.08em;text-transform:uppercase;color:var(--muted);font-weight:600}
-td:nth-child(2),td:nth-child(3){white-space:nowrap;font-variant-numeric:tabular-nums}
+.numbers td:nth-child(2),.numbers td:nth-child(3){white-space:nowrap;font-variant-numeric:tabular-nums}
 tbody tr:last-child td{border-bottom:0}
 tr.left td{color:var(--amber);font-weight:600}
 .small{font-size:.85rem;color:var(--muted)}
@@ -48,13 +48,18 @@ footer a{color:inherit}
   tr{padding:.65rem .8rem;border-bottom:1px solid var(--line)}
   tbody tr:last-child{border-bottom:0}
   td{border:0;padding:0}
-  td:nth-child(1),td:nth-child(2),td:nth-child(3){display:inline}
-  td:nth-child(1){font-weight:700}
-  td:nth-child(2){margin-left:.5rem;color:var(--muted)}
-  td:nth-child(2)::before{content:"said "}
-  td:nth-child(3)::before{content:" · "}
-  td:nth-child(3)::after{content:" yrs"}
-  td:nth-child(3){color:var(--muted)}
-  td:nth-child(4){display:block;margin-top:.2rem;font-size:.84rem;color:var(--muted)}
+  .numbers td:nth-child(1), .numbers td:nth-child(2), .numbers td:nth-child(3){display:inline}
+  .numbers td:nth-child(1){font-weight:700}
+  .numbers td:nth-child(2){margin-left:.5rem;color:var(--muted)}
+  .numbers td:nth-child(2)::before{content:"said "}
+  .numbers td:nth-child(3)::before{content:" · "}
+  .numbers td:nth-child(3)::after{content:" yrs"}
+  .numbers td:nth-child(3){color:var(--muted)}
+  .numbers td:nth-child(4){display:block;margin-top:.2rem;font-size:.84rem;color:var(--muted)}
   tr.left td{color:var(--amber)}
+  /* study tables (0002, 0003): one card per row, study name first */
+  .table-wrap:not(.numbers) td:nth-child(1){display:inline;font-weight:700}
+  .table-wrap:not(.numbers) td:nth-child(2){display:inline;color:var(--muted)}
+  .table-wrap:not(.numbers) td:nth-child(2)::before{content:" · "}
+  .table-wrap:not(.numbers) td:nth-child(3){display:block;margin-top:.2rem}
 }
